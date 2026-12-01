@@ -24,7 +24,7 @@ I've built and shipped systems across **Computer Vision**, **Deep Learning**, **
 
 I recently completed a LangChain and LangGraph Agentic AI engineering course, rebuilding every lesson from scratch in my own repositories. I work well in teams and independently, and I take documentation seriously.
 
-> 🥇 **1st Place NASA Space Apps [year, level]** &nbsp;·&nbsp; 🥉 **3rd Place AL Ru'ya Hackathon** &nbsp;·&nbsp; 💼 **Actively seeking junior AI/DS roles**
+> 🥇 **1st Place NASA Space Apps 2026, local** &nbsp;·&nbsp; 🥉 **3rd Place AL Ru'ya Hackathon** &nbsp;·&nbsp; 💼 **Actively seeking junior AI/DS roles**
 
 ---
 
